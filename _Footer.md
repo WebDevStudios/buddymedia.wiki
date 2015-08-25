@@ -1,1 +1,1 @@
-[http://buddypress.org](buddypress.org) [http://webdevstudios.com](webdevstudios.com)
+[buddypress.org]([http://buddypress.org) [webdevstudios.com]([http://buddypress.org)

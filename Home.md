@@ -12,9 +12,9 @@ The groups by default do not show the "add image" button on the activity form. I
 ## Creating Albums
 To create albums, visit your profile and click the media tab. After an album is created you can add images and edit the album info. There are three album types, public, friends, and private:
 
-* Public - viewable to anyone even logged out users
+* Public - viewable to anyone including logged out users
 * Friends - viewable by only those in your friends list
-* Private - only viewable but the user who created the album
+* Private - only viewable but the user who created the album (loggedin user)
 
 ## DEV Notes
 This plugin is a bit different that other media plugins for BuddyPress. Each album created is a custom post type. You can view and manage the albums in the admin just as you would a post or a page. The albums are listed under the menu item "User Media". Each image in the album is a post attachment. 

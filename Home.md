@@ -3,7 +3,7 @@ Welcome to the WDS-BP-Media wiki!
 ## Installation
 To install, download and add to to your site's plugins and activate. Currently there are no plugin settings. 
 
-## Activity Image Attachments
+## Activity Attachments
 When the plugin is activated there will be a button added to the activity post form to allow attaching an image to status updates. These are stored in an "Attachments" album on a profile. If this album does not exist it will be created. NOTE: This plugin replaces the default post-form.php. The file replacing the default from is similar in structure with a few additions to accommodate the UI for adding images. Also some styles have been added to give the form a more dedicated structure. 
 
 ## Group Attachments

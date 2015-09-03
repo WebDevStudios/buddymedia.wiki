@@ -1,4 +1,4 @@
-Welcome to the WDS-BP-Media wiki!
+Welcome to the BuddyMedia wiki!
 
 ## Installation
 To install, download and add to to your site's plugins and activate. Currently there are no plugin settings. 

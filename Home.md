@@ -16,7 +16,7 @@ To create albums, visit your profile and click the media tab. After an album is 
 
 * Public - viewable to anyone including logged out users
 * Friends - viewable by only those in your friends list
-* Private - only viewable but the user who created the album (loggedin user)
+* Private - only viewable by the user who created the album (loggedin user)
 
 ![](https://raw.githubusercontent.com/WebDevStudios/buddymedia/master/assets/screenshot-2.png)
 

@@ -11,8 +11,6 @@ When the plugin is activated there will be a button added to the activity post f
 ## Group Attachments
 The groups by default do not show the "add image" button on the activity form. In the group's settings there is an option to turn this functionality on per group. You can turn this on for all groups with `define('ENABLE_MEDIA', true)`. In the future this define will be moved to global settings. The images attached to group activity will show in a users Attachments Album. Currently no group album functionality but will be added in a future update.
 
-![](https://raw.githubusercontent.com/WebDevStudios/buddymedia/master/assets/screenshot-2.png)
-
 ## Creating Albums
 To create albums, visit your profile and click the media tab. After an album is created you can add images and edit the album info. There are three album types, public, friends, and private:
 
@@ -20,7 +18,7 @@ To create albums, visit your profile and click the media tab. After an album is 
 * Friends - viewable by only those in your friends list
 * Private - only viewable but the user who created the album (loggedin user)
 
-![](https://raw.githubusercontent.com/WebDevStudios/buddymedia/master/assets/screenshot-3.png)
+![](https://raw.githubusercontent.com/WebDevStudios/buddymedia/master/assets/screenshot-2.png)
 
 ## DEV Notes
 This plugin is a bit different that other media plugins for BuddyPress. Each album created is a custom post type. You can view and manage the albums in the admin just as you would a post or a page. The albums are listed under the menu item "User Media". Each image in the album is a post attachment. 
